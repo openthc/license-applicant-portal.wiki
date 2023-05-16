@@ -1,10 +1,10 @@
-# Enforcement Case Workflow
+# Correspondence Generation Workflow
 
 
 ```plantuml
 @startuml
 
-title "Coorespondence Generation Workflow"
+title "Correspondence Generation Workflow"
 
 actor Licensee
 actor LAP
